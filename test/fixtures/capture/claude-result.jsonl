@@ -1,0 +1,1 @@
+{"type":"user","uuid":"c","sessionId":"parent","timestamp":"2026-12-06T12:00:03.000Z","message":{"content":[{"type":"tool_result","tool_use_id":"use","content":"TOOL RESULT BODY","is_error":true}]}}

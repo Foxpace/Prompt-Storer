@@ -1,0 +1,7 @@
+{"type":"session.start","data":{"sessionId":"cp1","copilotVersion":"1.0","selectedModel":"test-model","context":{"cwd":"/project"}},"id":"co-1","timestamp":"2026-12-06T12:00:01.000Z"}
+{"type":"user.message","data":{"content":"Run the tests."},"id":"co-2","timestamp":"2026-12-06T12:00:02.000Z"}
+{"type":"assistant.message","data":{"content":"Starting now.","toolRequests":[{"toolCallId":"call","name":"bash","arguments":{"command":"dart test"}}]},"id":"co-3","timestamp":"2026-12-06T12:00:03.000Z"}
+{"type":"tool.execution_start","data":{"toolCallId":"call","toolName":"bash","arguments":{"command":"dart test"}},"id":"co-4","timestamp":"2026-12-06T12:00:04.000Z"}
+{"type":"tool.execution_complete","data":{"toolCallId":"call","success":true,"shellExecution":{"exitCode":0},"result":{"content":"IGNORED RESULT"},"fileEdits":[{"path":"test/example.dart","kind":"edit"}]},"id":"co-5","timestamp":"2026-12-06T12:00:05.000Z"}
+{"type":"session.usage_record","data":{"usage":{"model":"test-model","inputTokens":40,"outputTokens":10,"accounting":{"usageId":"request1"}}},"id":"co-6","timestamp":"2026-12-06T12:00:06.000Z"}
+{"type":"session.shutdown","data":{"modelMetrics":{"test-model":{"usage":{"inputTokens":40,"outputTokens":10},"totalNanoAiu":100},"":{"totalNanoAiu":5}}},"id":"co-7","timestamp":"2026-12-06T12:00:07.000Z"}

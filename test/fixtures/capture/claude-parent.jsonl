@@ -1,0 +1,2 @@
+{"type":"user","uuid":"a","sessionId":"parent","timestamp":"2026-12-06T12:00:01.000Z","message":{"content":"Review the repository."}}
+{"type":"assistant","uuid":"b","sessionId":"parent","timestamp":"2026-12-06T12:00:02.000Z","message":{"content":[{"type":"text","text":"I will inspect it."},{"type":"tool_use","id":"use","name":"Bash","input":{"command":"dart test --large-argument"}}],"model":"claude-test"}}
