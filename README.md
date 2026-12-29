@@ -34,6 +34,10 @@ prompt-storer list
 
 The installer preserves existing hooks. In Codex, review and trust the new entries in `/hooks`. Restart open provider CLIs after installation. If you move the bundle, rerun `install-hooks`. Run `prompt-storer doctor` to check the archive and hook setup.
 
+## The idea
+
+You remember the fix, but was it in a Codex session or a Claude Code conversation? Keep a local copy of each session as you work. When you need the details, you can filter a single list by project or date and read the prompts, replies, and tool activity together.
+
 ## Capture and backfill
 
 The archive stores prompts, replies, plans, summaries, and selected tool activity from local transcripts and hooks. It keeps Claude Code subagent activity with its parent and omits full tool output, diffs, attachments, and internal reasoning.
@@ -95,3 +99,7 @@ dart build cli -t tool/archive_benchmark.dart -o build/archive-bench
 ```
 
 Choose `light`, `regular`, or `heavy`. Pass `--open-only` to measure archive open and read costs without running hooks.
+
+## License
+
+[MIT](LICENSE)
